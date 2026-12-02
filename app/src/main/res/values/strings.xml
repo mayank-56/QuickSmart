@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">QuickSmart</string>
+
+    <string name="profile_back">← Back</string>
+    <string name="profile_title">My Profile</string>
+    <string name="profile_subtitle">Manage your personal information</string>
+    <string name="profile_avatar_symbol">👤</string>
+    <string name="profile_details">Personal Details</string>
+
+    <string name="profile_full_name">Full Name</string>
+    <string name="profile_name_hint">Enter your full name</string>
+
+    <string name="profile_email">Email Address</string>
+    <string name="profile_email_hint">Email address</string>
+
+    <string name="profile_contact">Contact Number</string>
+    <string name="profile_contact_hint">Enter contact number</string>
+
+    <string name="profile_save">Save Changes</string>
+    <string name="profile_security_note">Your information is securely stored in Firebase</string>
+
+</resources>

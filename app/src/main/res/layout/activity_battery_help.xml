@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F7FF"
+    android:fillViewport="true"
+    android:scrollbars="none"
+    tools:ignore="HardcodedText">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <ImageView
+            android:layout_width="85dp"
+            android:layout_height="85dp"
+            android:src="@drawable/quicksmart_logo"
+            android:contentDescription="QuickSmart Logo"
+            android:scaleType="fitCenter" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="7dp"
+            android:text="Battery Help"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#0755C9" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Request Roadside Battery Assistance"
+            android:textSize="13sp"
+            android:textColor="#52627A" />
+
+        <TextView
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:text="Vehicle Type"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#10234F" />
+
+        <Spinner
+            android:id="@+id/spVehicleType"
+            android:layout_width="300dp"
+            android:layout_height="52dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/edittext_bg"
+            android:popupBackground="#FFFFFF"
+            android:spinnerMode="dropdown"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp" />
+
+        <EditText
+            android:id="@+id/etVehicleModel"
+            android:layout_width="300dp"
+            android:layout_height="52dp"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/edittext_bg"
+            android:hint="Enter vehicle model"
+            android:singleLine="true"
+            android:paddingStart="15dp"
+            android:paddingEnd="15dp"
+            android:textSize="15sp"
+            android:textColor="#10234F"
+            android:textColorHint="#52627A" />
+
+        <TextView
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Battery Problem"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#10234F" />
+
+        <Spinner
+            android:id="@+id/spBatteryProblem"
+            android:layout_width="300dp"
+            android:layout_height="52dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/edittext_bg"
+            android:popupBackground="#FFFFFF"
+            android:spinnerMode="dropdown"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp" />
+
+        <EditText
+            android:id="@+id/etLocation"
+            android:layout_width="300dp"
+            android:layout_height="52dp"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/edittext_bg"
+            android:hint="Enter your location"
+            android:singleLine="true"
+            android:paddingStart="15dp"
+            android:paddingEnd="15dp"
+            android:textSize="15sp"
+            android:textColor="#10234F"
+            android:textColorHint="#52627A" />
+
+        <Button
+            android:id="@+id/btnSubmitRequest"
+            android:layout_width="300dp"
+            android:layout_height="52dp"
+            android:layout_marginTop="25dp"
+            android:text="Submit Request"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#0755C9" />
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "311783876916",
+    "project_id": "quicksmart-39960",
+    "storage_bucket": "quicksmart-39960.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:311783876916:android:ccaa056f91ef735b2b5d61",
+        "android_client_info": {
+          "package_name": "com.example.quicksmart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRaIdPjmfOz-r-S6DqP_jaghCURXhTWjI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F7FF"
+    android:fillViewport="true"
+    android:scrollbars="none"
+    tools:ignore="HardcodedText,Autofill">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="22dp"
+        android:paddingBottom="18dp">
+
+        <ImageView
+            android:id="@+id/imgCarLogo"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_gravity="start"
+            android:src="@drawable/quicksmart_logo"
+            android:contentDescription="QuickSmart Logo"
+            android:scaleType="fitCenter" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="QuickSmart"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#0755C9" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ride  •  Rent  •  Travel"
+            android:textSize="13sp"
+            android:textColor="#40516A" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="17dp"
+            android:text="Create Account"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#10234F" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="16dp"
+            android:text="Join QuickSmart and start your journey"
+            android:textSize="14sp"
+            android:textColor="#40516A" />
+
+        <EditText
+            android:id="@+id/etName"
+            android:layout_width="300dp"
+            android:layout_height="52dp"
+            android:layout_gravity="center"
+            android:hint="Full Name"
+            android:textSize="15sp"
+            android:textColor="#10234F"
+            android:textColorHint="#52627A"
+            android:drawableStart="@drawable/user_svgrepo_com__1_"
+            android:drawablePadding="10dp"
+            android:drawableTint="#0755C9"
+            android:paddingStart="15dp"
+            android:paddingEnd="15dp"
+            android:singleLine="true"
+            android:inputType="textPersonName"
+            android:background="@drawable/edittext_bg"
+            android:layout_marginBottom="14dp" />
+
+        <EditText
+            android:id="@+id/etContact"
+            android:layout_width="300dp"
+            android:layout_height="52dp"
+            android:layout_gravity="center"
+            android:hint="Mobile Number"
+            android:textSize="15sp"
+            android:textColor="#10234F"
+            android:textColorHint="#52627A"
+            android:drawableStart="@drawable/phone_svgrepo_com"
+            android:drawablePadding="10dp"
+            android:drawableTint="#0755C9"
+            android:paddingStart="15dp"
+            android:paddingEnd="15dp"
+            android:singleLine="true"
+            android:inputType="phone"
+            android:background="@drawable/edittext_bg"
+            android:layout_marginBottom="14dp" />
+
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="300dp"
+            android:layout_height="52dp"
+            android:layout_gravity="center"
+            android:hint="Email Address"
+            android:textSize="15sp"
+            android:textColor="#10234F"
+            android:textColorHint="#52627A"
+            android:drawableStart="@drawable/email_svgrepo_com__3_"
+            android:drawablePadding="10dp"
+            android:drawableTint="#0755C9"
+            android:paddingStart="15dp"
+            android:paddingEnd="15dp"
+            android:singleLine="true"
+            android:inputType="textEmailAddress"
+            android:background="@drawable/edittext_bg"
+            android:layout_marginBottom="14dp" />
+
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="300dp"
+            android:layout_height="52dp"
+            android:layout_gravity="center"
+            android:hint="Password"
+            android:textSize="15sp"
+            android:textColor="#10234F"
+            android:textColorHint="#52627A"
+            android:drawableStart="@drawable/password_lock_svgrepo_com"
+            android:drawablePadding="10dp"
+            android:drawableTint="#0755C9"
+            android:paddingStart="15dp"
+            android:paddingEnd="15dp"
+            android:singleLine="true"
+            android:inputType="textPassword"
+            android:background="@drawable/edittext_bg"
+            android:layout_marginBottom="14dp" />
+
+        <EditText
+            android:id="@+id/etConfirmPassword"
+            android:layout_width="300dp"
+            android:layout_height="52dp"
+            android:layout_gravity="center"
+            android:hint="Confirm Password"
+            android:textSize="15sp"
+            android:textColor="#10234F"
+            android:textColorHint="#52627A"
+            android:drawableStart="@drawable/password_lock_svgrepo_com"
+            android:drawablePadding="10dp"
+            android:drawableTint="#0755C9"
+            android:paddingStart="15dp"
+            android:paddingEnd="15dp"
+            android:singleLine="true"
+            android:inputType="textPassword"
+            android:background="@drawable/edittext_bg"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnSignup"
+            android:layout_width="300dp"
+            android:layout_height="52dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#0755C9"
+            android:text="Sign Up"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF" />
+
+        <TextView
+            android:id="@+id/tvLogin"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:text="Already have an account? Login"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#0755C9"
+            android:clickable="true"
+            android:focusable="true" />
+
+    </LinearLayout>
+
+</ScrollView>
